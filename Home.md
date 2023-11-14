@@ -1,4 +1,4 @@
-# Crazy Display - Wiki
+# Servidor RPI Crazy Display - Wiki
 ## 1. Introducción
 Bienvenido a la Wiki de Crazy Display. En esta sección, exploraremos cómo funciona el servidor alojado en una Raspberry Pi y cómo se comunica con los clientes para mostrar mensajes en un display.
 
